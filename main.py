@@ -5,6 +5,8 @@ Entry for make.fun's "Fridge Raid Breakfast: The $5 Student Recipe Contest".
 Writes the recipe to $MAKEFUN_OUTPUT_DIR/entry.txt, falling back to
 /output/entry.txt, then to entry.txt next to this script, and prints it.
 No external dependencies, fully deterministic: same output every run.
+Cooking note: about 7-8 minutes active cooking in one pan, plus plating.
+Protein note: ~40g per serving comes from 2 eggs, Greek yogurt, and cheddar.
 """
 
 import os
